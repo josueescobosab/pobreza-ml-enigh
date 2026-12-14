@@ -74,4 +74,4 @@ Python 3.13 · DuckDB · SQL · pandas · scikit-learn · matplotlib · uv · Gi
 
 ## Autor
 
-Josué Escobosa · Maestría en Ciencia de Datos y Políticas Públicas, Tecnológico de Monterrey
+Josué Escobosa · Maestría en Ciencia de Datos y Políticas Públicas, Tecnológico de Monterrey · [LinkedIn](https://www.linkedin.com/in/josue-escobosa-50967a283)
