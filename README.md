@@ -1,5 +1,3 @@
-# pobreza-ml-enigh
-Repositorio - Clasificación de hogares en pobreza con Machine Learning (ENIGH 2024)
 # Predicción de pobreza por ingresos en hogares mexicanos (ENIGH 2024)
 
 Modelos de machine learning que identifican hogares en pobreza por ingresos a partir de características observables del hogar, **sin usar su ingreso**, con datos de la Encuesta Nacional de Ingresos y Gastos de los Hogares (ENIGH) 2024 del INEGI.
